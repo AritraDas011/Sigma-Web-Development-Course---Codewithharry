@@ -1,0 +1,41 @@
+.container{
+width: 70vw;
+height: 70vh;
+background-color: rgba(0, 0, 255, 0.815);
+position: relative;
+}
+.vertical{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    animation: y-side 1s 0.1s infinite;
+}
+.circle{
+    width: 121px;
+    height: 121px;
+    background-color: rgba(255, 0, 0, 0.986);
+    border-radius: 70px;
+    animation: x-side 4s ease-in-out 0.1s infinite alternate;
+    
+}
+@keyframes y-side {
+    0%{
+        transform: translateY(0);
+        animation-timing-function: ease-out;
+    }
+    50%{
+        transform: translateY(-250px);
+        animation-timing-function: ease-in;
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
+@keyframes x-side {
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(60vw);
+    }
+}
