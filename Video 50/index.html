@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Filters</title>
+    <style>
+        .container{
+            display:inline-flex ;
+            flex-direction: column;
+            
+        }
+        img{
+            padding: 50px;
+        }
+        .img1{
+         filter: blur(5px);
+        }
+        .img2{
+      filter: contrast(20%);
+        }
+        .img3{
+        filter:  grayscale(100%);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <img class="img1" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2nCjtWxKQjokWaoheFmiFC5y_tpcutDutFiLtldkq75c-DaPM68lKwOMYA_hYTBJHaLVKbgmByQV4-tah8q4T7f1op1azVE0pR3LnQzv9-A&s=10" alt="">
+    <img class="img2" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH5C2f41J1yvXvR802J6v2w-ScahEbQt983soBUvdNIV9DJCSQbDi0zVktDgcKOzm1vAR_bbPRPE_bfIY3o4NsrCH5Z8xMNxZURxrAVvr5Sw&s=10" alt="">
+    <img class="img3" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIlcsFI9HlhaPNmkcYAI1LWhd0FL6F4-AS-6-rKYNKb_woeexpc5NNufPAgomjE1M-Ax74WSV2uDZEwLnNlkNPU3O1ssNzwAB2fXEgr2r3fw&s=10" alt="">
+    </div>
+</body>
+</html>
